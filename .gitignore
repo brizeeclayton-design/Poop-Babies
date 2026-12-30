@@ -1,0 +1,5 @@
+.godot/
+/android/
+node_modules
+.wrangler/
+/build/
