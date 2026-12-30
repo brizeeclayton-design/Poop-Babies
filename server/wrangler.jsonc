@@ -1,6 +1,7 @@
 {
   "name": "poop-babies-rooms",
   "main": "src/index.js",
+  "workers_dev": true, // gives it a public workers.dev address
   "compatibility_date": "2026-01-01",
   "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }] },
   // The free plan only allows the SQLite kind. Nothing is actually stored.

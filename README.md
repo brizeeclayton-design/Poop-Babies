@@ -1,5 +1,7 @@
 # Poop Babies
 
+Play in a browser: https://brizeeclayton-design.github.io/Poop-Babies/
+
 Open the folder in Godot 4.8 and press F5.
 
 | Key | Action |

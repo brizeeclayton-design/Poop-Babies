@@ -14,8 +14,9 @@ Players find each other through a small room server in `server/`. It runs on Clo
 free plan.
 
 1. Deploy it:
-   [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/brizeeclayton-design/poop-babies/tree/main/server)
-2. Copy the address it gives you, such as `https://poop-babies-rooms.yourname.workers.dev`.
+   [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/brizeeclayton-design/Poop-Babies/tree/main/server)
+2. In the Worker's Settings, under Domains & Routes, make sure `workers.dev` is enabled.
+   Copy its address, such as `https://poop-babies-rooms.yourname.workers.dev`.
 3. In Godot, open Project Settings, turn on Advanced Settings, and set
    `poop_babies/online/server_url` to that address with `wss://` in place of `https://`.
 4. Export the web version again.

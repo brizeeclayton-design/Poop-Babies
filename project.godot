@@ -50,7 +50,7 @@ common/physics_interpolation=true
 
 [poop_babies]
 
-online/server_url=""
+online/server_url="wss://poop-babies-rooms.brizeeclayton-1ac.workers.dev"
 
 [rendering]
 
